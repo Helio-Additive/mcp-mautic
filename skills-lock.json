@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "mcp": {
+      "commit": "63ca9bcbcd53e73f82deaa3fc5184bf9b7f9ad0e",
+      "computedHash": "48079d2c031a94511409aac2f364611fc7de7f52095f0d7600f75f48fed8ba35",
+      "skillPath": "mcp/SKILL.md",
+      "source": "Helio-Additive/skills",
+      "sourceType": "github"
+    },
+    "repo": {
+      "commit": "63ca9bcbcd53e73f82deaa3fc5184bf9b7f9ad0e",
+      "computedHash": "d579618fdfb5a0b4ec84245af91f19be3ea9e5ed8fd6335afe0ce54a888ad6a5",
+      "skillPath": "repo/SKILL.md",
+      "source": "Helio-Additive/skills",
+      "sourceType": "github"
+    },
+    "testing": {
+      "commit": "63ca9bcbcd53e73f82deaa3fc5184bf9b7f9ad0e",
+      "computedHash": "3eb4c0306607ef3b917153773b284b2514575bedc19f38e92cc304bd473dcc8f",
+      "skillPath": "testing/SKILL.md",
+      "source": "Helio-Additive/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
